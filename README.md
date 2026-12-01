@@ -133,7 +133,7 @@ claude mcp add gokapi --env GOKAPI_URL=... --env GOKAPI_API_KEY=... -- gokapi-mc
 ### [maintainerr-mcp](https://github.com/arr-mcps/maintainerr-mcp)
 [![Latest release](https://img.shields.io/github/v/release/arr-mcps/maintainerr-mcp)](https://github.com/arr-mcps/maintainerr-mcp/releases/latest)
 
-MCP server for [Maintainerr](https://github.com/jorenn92/Maintainerr) —
+MCP server for [Maintainerr](https://github.com/Maintainerr/Maintainerr) —
 manage collections, rules, notifications, and media-server cleanup across
 Jellyfin, Sonarr, Radarr, and Seerr.
 
